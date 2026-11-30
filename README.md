@@ -13,6 +13,12 @@ Sistema web que centraliza a gestão administrativa de profissionais de Psicolog
 - Victor Costa
 - Giovana Amaral
 
+> Função de cada integrante: [07 — Relatório da equipe](documentacao/07-RELATORIO-DA-EQUIPE.md)
+
+## Vídeo-pitch
+
+▶️ <https://www.youtube.com/watch?feature=shared&v=Vj5S0vq7TaU>
+
 ## Arquitetura
 
 ```
@@ -124,3 +130,5 @@ O sistema grava o momento exato da confirmação e, a partir daí, calcula a **t
 | [04 — Rotas da API](documentacao/04-API.md) | Endpoints, exemplos e códigos de status |
 | [05 — Testes](documentacao/05-TESTES.md) | Testes automatizados e roteiro de validação manual |
 | [06 — Manual do usuário](documentacao/06-MANUAL-DO-USUARIO.md) | Instalação passo a passo e uso de cada tela |
+| [07 — Relatório da equipe](documentacao/07-RELATORIO-DA-EQUIPE.md) | Função de cada integrante e atuação no projeto |
+| [08 — Evidências](documentacao/08-EVIDENCIAS.md) | Capturas de tela dos fluxos principais funcionando |
