@@ -1,0 +1,11 @@
+# Dependências instaladas pelo npm
+node_modules/
+
+# Código JavaScript gerado pelo "npm run build"
+dist/
+
+# Configuração local (senha do banco) — não vai para o Git
+.env
+
+# Logs
+npm-debug.log*

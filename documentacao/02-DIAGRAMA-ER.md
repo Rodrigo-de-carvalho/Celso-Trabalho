@@ -1,5 +1,9 @@
 # Diagrama Entidade-Relacionamento — PsiGestor
 
+![Diagrama ER do PsiGestor](../banco-de-dados/diagrama-er.png)
+
+> Imagem do DER em [`banco-de-dados/diagrama-er.png`](../banco-de-dados/diagrama-er.png). A mesma modelagem aparece abaixo em Mermaid.
+
 > O diagrama abaixo está escrito em **Mermaid** e é renderizado automaticamente pelo GitHub.
 > Para gerar uma imagem para o documento impresso, cole o código em <https://mermaid.live>.
 
