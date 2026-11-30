@@ -15,8 +15,8 @@ em que cada parte do sistema foi enviada por quem ficou responsável por ela.
 |---|---|---|---|
 | **Victor Costa** | [VictorCosta18](https://github.com/VictorCosta18) | Banco de dados | Script MySQL com tabelas, chaves, restrições e dados fictícios (`banco-de-dados/schema.sql`) e o diagrama entidade-relacionamento (`banco-de-dados/diagrama-er.png`) |
 | **Gabriel Oliveira** | [bylzn](https://github.com/bylzn) | Back-end | API REST em Node.js + TypeScript (Express e TypeORM): rotas, controladores, serviços, entidades, autenticação com token, autorização por perfil, tratamento de erros e testes automatizados (`backend/`) |
-| **Pedro Gustavo** | [Brunim-js](https://github.com/Brunim-js) | Front-end (telas) | Código-fonte da interface em React + TypeScript: login, painel, usuários, psicólogos, pacientes, agenda, auditoria e meu perfil, com os componentes, o contexto de autenticação, a integração com a API e o estilo visual (`frontend/src/`) |
-| **Giovana Amaral** | [AthenaTI22](https://github.com/AthenaTI22) | Front-end (estrutura e configuração) | Estrutura do projeto React: dependências, configuração do TypeScript e arquivos públicos (`frontend/package.json`, `frontend/tsconfig.json`, `frontend/public/`), além da limpeza de arquivos enviados por engano |
+| **Pedro Gustavo** | [Brunim-js](https://github.com/Brunim-js) | Front-end | Interface web em React + TypeScript: telas, componentes, integração com a API, estilo visual e configuração do projeto (`frontend/`) |
+| **Giovana Amaral** | [AthenaTI22](https://github.com/AthenaTI22) | Front-end | Interface web em React + TypeScript: telas, componentes, integração com a API, estilo visual e configuração do projeto (`frontend/`) |
 | **Rodrigo de Carvalho** | [Rodrigo-de-carvalho](https://github.com/Rodrigo-de-carvalho) | Documentação e integração | README, documentação completa (`documentacao/01` a `06`), organização final do repositório, este relatório e as evidências (`documentacao/07` e `08`) |
 
 ## Linha do tempo das entregas
@@ -25,9 +25,9 @@ em que cada parte do sistema foi enviada por quem ficou responsável por ela.
 |---|---|---|
 | 28/11/2026 | Rodrigo de Carvalho | README do projeto |
 | 29/11/2026 | Rodrigo de Carvalho | Documentação: projeto, DER, dicionário de dados, API, testes e manual |
-| 29/11/2026 | Giovana Amaral | Estrutura e configuração do front-end |
+| 29/11/2026 | Giovana Amaral | Front-end |
 | 29/11/2026 | Gabriel Oliveira | Back-end completo com testes |
-| 29/11/2026 | Pedro Gustavo | Telas e componentes do front-end |
+| 29/11/2026 | Pedro Gustavo | Front-end |
 | 29/11/2026 | Victor Costa | Script do banco de dados e DER |
 | 29/11/2026 | Rodrigo de Carvalho | Organização das pastas (`frontend`, `banco-de-dados`, `documentacao`) |
 | 30/11/2026 | Rodrigo de Carvalho | Relatório da equipe, evidências e link do vídeo-pitch |
