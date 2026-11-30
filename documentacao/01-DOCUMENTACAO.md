@@ -7,8 +7,8 @@
 | | |
 |---|---|
 | **Produto** | PsiGestor — Plataforma de Gestão para Profissionais de Psicologia |
-| **Turma** | *(preencher)* |
-| **Data** | *(preencher)* |
+| **Turma** | ADS e SI |
+| **Data** | 10/11/2026 |
 
 **Integrantes:**
 
@@ -18,7 +18,7 @@
 - Victor Costa
 - Giovana Amaral
 
-> **Documentos complementares:** [Diagrama ER](02-DIAGRAMA-ER.md) · [Dicionário de Dados](03-DICIONARIO-DE-DADOS.md) · [Rotas da API](04-API.md) · [Testes](05-TESTES.md) · [Manual do Usuário](06-MANUAL-DO-USUARIO.md)
+> **Documentos complementares:** [Diagrama ER](02-DIAGRAMA-ER.md) · [Dicionário de Dados](03-DICIONARIO-DE-DADOS.md) · [Rotas da API](04-API.md) · [Testes](05-TESTES.md) · [Manual do Usuário](06-MANUAL-DO-USUARIO.md) · [Relatório da Equipe](07-RELATORIO-DA-EQUIPE.md) · [Evidências](08-EVIDENCIAS.md) · [Vídeo-pitch](https://www.youtube.com/watch?feature=shared&v=Vj5S0vq7TaU)
 
 ---
 
